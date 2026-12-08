@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вокруг света — сайт о путешествиях</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo">🌍 Вокруг света</a>
+      <nav class="nav" id="nav">
+        <a href="#hero" class="nav__link">Главная</a>
+        <a href="#destinations" class="nav__link">Направления</a>
+        <a href="#about" class="nav__link">О нас</a>
+        <a href="#subscribe" class="nav__link">Подписка</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="hero__content container">
+      <h1>Откройте мир заново</h1>
+      <p>Маршруты, которые запомнятся на всю жизнь: от берегов Байкала до закатов Санторини.</p>
+      <a href="#destinations" class="btn">Выбрать направление</a>
+    </div>
+  </section>
+
+  <section class="section" id="destinations">
+    <div class="container">
+      <h2 class="section__title">Популярные направления</h2>
+      <p class="section__subtitle">Добавляйте места в избранное — они сохранятся между визитами на сайт.</p>
+      <div class="cards" id="cards"></div>
+    </div>
+  </section>
+
+  <section class="section section--gray" id="about">
+    <div class="container about">
+      <img src="images/about.jpg" alt="Путешественники в горах" class="about__img">
+      <div class="about__text">
+        <h2 class="section__title">Кто мы</h2>
+        <p>Команда путешественников, которые объездили более 40 стран и делятся проверенными маршрутами, честными обзорами и лайфхаками — от дешёвых авиабилетов до лучших точек для фото.</p>
+        <button class="btn btn--outline" id="aboutBtn">Узнать больше</button>
+        <p id="aboutMore" class="about__more hidden">Мы не продаём туры и не работаем с агентствами. Всё, что вы читаете на сайте, — личный опыт: мы сами ходим маршрутами, считаем бюджет и фотографируем рассветы в 5 утра ради одного кадра.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="subscribe">
+    <div class="container subscribe">
+      <h2 class="section__title">Письма о путешествиях</h2>
+      <p>Раз в две недели — новый маршрут, подборка билетов и ни одного спама.</p>
+      <form class="subscribe__form" id="subscribeForm">
+        <input type="email" id="email" placeholder="Ваш e-mail" required>
+        <button type="submit" class="btn">Подписаться</button>
+      </form>
+      <p id="formMsg" class="subscribe__msg"></p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">© 2026 «Вокруг света». Путешествуйте вкусно и бережно.</div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
